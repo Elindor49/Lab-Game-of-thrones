@@ -1,0 +1,10 @@
+test,status,detail
+row_count,PASS,47
+unique_id,PASS,47 distinct IDs
+no_blank_names,PASS,No blank names
+zero_chapter_preserved,PASS,Will: chapter 0
+missing_not_dead,PASS,Sansa: death not recorded
+house_normalization,PASS,House Stark -> Stark
+year_299,PASS,14
+year_house_intersection,PASS,5
+unknown_fields,PASS,No fabricated metadata

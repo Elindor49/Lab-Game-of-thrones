@@ -1,0 +1,48 @@
+id,name,house,year,book,chapter,intro,gender,noble,dead,death_type,region
+C0001,Rickon Stark,Stark,,,,7,1,1,False,Unknown,Unknown
+C0002,Rigney,No allegiance,,,,11,1,0,False,Unknown,Unknown
+C0003,Robar Royce,Baratheon,299.0,2.0,6.0,29,1,1,True,Unknown,Unknown
+C0004,Robb Stark,Stark,299.0,3.0,51.0,1,1,1,True,Unknown,Unknown
+C0005,Robert Baratheon,Baratheon,298.0,1.0,47.0,4,1,1,True,Unknown,Unknown
+C0006,Robert Arryn,Arryn,,,,40,1,1,False,Unknown,Unknown
+C0007,Robett Glover,Stark,,,,53,1,1,False,Unknown,Unknown
+C0008,Robin Flint,Stark,299.0,3.0,51.0,63,1,1,True,Unknown,Unknown
+C0009,Rodrik Cassel,Stark,299.0,2.0,66.0,7,1,1,True,Unknown,Unknown
+C0010,Rodrik Harlaw,Greyjoy,,,,11,1,1,False,Unknown,Unknown
+C0011,Rorge,No allegiance,300.0,4.0,37.0,1,1,0,True,Unknown,Unknown
+C0012,Rowan,Wildling,300.0,5.0,69.0,37,1,0,True,Unknown,Unknown
+C0013,Rupert Brax,Lannister,299.0,2.0,32.0,32,1,0,True,Unknown,Unknown
+C0014,Ryman Frey,No allegiance,300.0,4.0,44.0,14,1,1,True,Unknown,Unknown
+C0015,Samwell Tarly,Night's Watch,,,,70,1,1,False,Unknown,Unknown
+C0016,Sandor Clegane,No allegiance,300.0,4.0,31.0,7,1,1,True,Unknown,Unknown
+C0017,Sansa Stark,Stark,,,,7,0,1,False,Unknown,Unknown
+C0018,Senelle,Lannister,300.0,4.0,24.0,3,0,0,True,Unknown,Unknown
+C0019,Shae,Lannister,300.0,3.0,77.0,62,0,0,True,Unknown,Unknown
+C0020,Shagwell,No allegiance,300.0,4.0,20.0,30,1,0,True,Unknown,Unknown
+C0021,Shireen Baratheon,Baratheon,,,,0,0,1,False,Unknown,Unknown
+C0022,Shyra Errol,Baratheon,300.0,4.0,,42,0,1,True,Unknown,Unknown
+C0023,Small Paul,Night's Watch,299.0,3.0,18.0,0,1,0,True,Unknown,Unknown
+C0024,Squint,Greyjoy,299.0,2.0,50.0,50,1,0,True,Unknown,Unknown
+C0025,Squirrel,Wildling,300.0,5.0,69.0,37,0,0,True,Unknown,Unknown
+C0026,Stalwart Shield,Targaryen,300.0,5.0,2.0,2,1,0,True,Unknown,Unknown
+C0027,Stevron Frey,Stark,299.0,2.0,35.0,59,1,1,True,Unknown,Unknown
+C0028,Stiv,Wildling,298.0,1.0,37.0,37,1,0,True,Unknown,Unknown
+C0029,Stone Thumbs,Wildling,299.0,3.0,55.0,41,1,0,True,Unknown,Unknown
+C0030,Styr,Wildling,300.0,3.0,26.0,7,1,1,True,Unknown,Unknown
+C0031,Syrio Forel,Stark,298.0,1.0,50.0,22,1,0,True,Unknown,Unknown
+C0032,Theon Greyjoy,Greyjoy,,,,1,1,1,False,Unknown,Unknown
+C0033,Thistle,Wildling,300.0,5.0,0.0,0,0,0,True,Unknown,Unknown
+C0034,Tion Frey,Lannister,299.0,3.0,20.0,20,0,1,True,Unknown,Unknown
+C0035,Tomard,Stark,298.0,1.0,49.0,22,1,0,True,Unknown,Unknown
+C0036,Torrhen Karstark,Stark,298.0,1.0,63.0,53,1,1,True,Unknown,Unknown
+C0037,Tyrion Lannister,Lannister,,,,4,1,1,False,Unknown,Unknown
+C0038,Tywin Lannister,Lannister,300.0,3.0,77.0,42,1,1,True,Unknown,Unknown
+C0039,Varys,Targaryen,,,,25,1,0,False,Unknown,Unknown
+C0040,Viserys Targaryen,Targaryen,298.0,1.0,46.0,3,1,1,True,Unknown,Unknown
+C0041,Waymar Royce,Night's Watch,297.0,1.0,0.0,0,1,1,True,Unknown,Unknown
+C0042,Will,Night's Watch,297.0,1.0,0.0,0,1,0,True,Unknown,Unknown
+C0043,Wendel Manderly,Stark,299.0,3.0,51.0,55,1,1,True,Unknown,Unknown
+C0044,Willem Lannister,Lannister,299.0,3.0,20.0,19,1,1,True,Unknown,Unknown
+C0045,Ygritte,Wildling,299.0,3.0,55.0,51,0,0,True,Unknown,Unknown
+C0046,Yoren,Night's Watch,299.0,2.0,19.0,13,1,0,True,Unknown,Unknown
+C0047,Talbert Serry,Tyrell,300.0,4.0,29.0,29,1,1,True,Unknown,Unknown
